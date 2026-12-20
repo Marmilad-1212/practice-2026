@@ -1,0 +1,67 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="XcgqEh4krkwesAzZt7JV" name="Страница-1">
+    <mxGraphModel dx="1934" dy="1181" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;" value="Начало" vertex="1">
+          <mxGeometry height="40" width="200" x="200" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="input" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;" value="Ввод списка A длины n" vertex="1">
+          <mxGeometry height="50" width="200" x="200" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="init" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sum = 0&lt;br&gt;i = 0" vertex="1">
+          <mxGeometry height="50" width="200" x="200" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="cond" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="i &lt; n?" vertex="1">
+          <mxGeometry height="80" width="160" x="220" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="body" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sum = sum + A[i]&lt;br&gt;i = i + 1" vertex="1">
+          <mxGeometry height="50" width="200" x="200" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="avg" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="avg = sum / n" vertex="1">
+          <mxGeometry height="40" width="200" x="500" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="output" parent="1" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;" value="Вывод avg" vertex="1">
+          <mxGeometry height="50" width="200" x="500" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="end" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;" value="Конец" vertex="1">
+          <mxGeometry height="40" width="200" x="500" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="start" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;" target="input">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="input" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;" target="init">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="init" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;" target="cond">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="cond" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;" target="body" value="Да">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="body" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="cond">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="425" />
+              <mxPoint x="150" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="cond" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;exitX=1;exitY=0.5;" target="avg" value="Нет">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="avg" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;" target="output">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="output" style="edgeStyle=orthogonalEdgeStyle;endArrow=classic;html=1;" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
